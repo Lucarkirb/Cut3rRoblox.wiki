@@ -1,5 +1,11 @@
 # Documentation of Cut3r's API
 
+## Settings
+
+at the top of the module script, there is a table for settings. 
+
+- `IterationLimit` is the amount of iterations `:Shatter()` can do. If the number passed through `:Shatter()` is higher than the number set, Cut3r would refuse to continue. You can bypass this by setting this option to a higher number.
+
 ## Slice()
 
 **A fair warning, Cut3r does not properly support models yet.**
@@ -70,3 +76,5 @@ script.Parent.ProximityPrompt.Triggered:Connect(function()
 	script.Parent.ProximityPrompt.Enabled = false
 end)
 ```
+
+When the proximity prompt is triggered, the part would crumble into pieces! 
