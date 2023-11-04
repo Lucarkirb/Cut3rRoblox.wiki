@@ -31,7 +31,7 @@ From the image shown, the slice by default is top-down, so your results will be 
 
 ### Example
 
-place a Proximity Prompt along with a script inside a part with this code.
+Place a Proximity Prompt along with a script inside a part with this code.
 
 ```lua
 local Cut3r = require(game.ServerScriptService.Cut3r)
@@ -67,7 +67,7 @@ This Shatters a part or union operation into smaller pieces, allowing you to cre
 
 ### Example
 
-place a Proximity Prompt along with a script inside a part with this code.
+Place a Proximity Prompt along with a script inside a part with this code.
 
 ```lua
 local Cut3r = require(game.ServerScriptService.Cut3r)
@@ -77,4 +77,4 @@ script.Parent.ProximityPrompt.Triggered:Connect(function()
 end)
 ```
 
-When the proximity prompt is triggered, the part would crumble into pieces! 
+When the proximity prompt is triggered, the part crumbles into pieces! 
