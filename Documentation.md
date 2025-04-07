@@ -21,7 +21,7 @@ This cuts a part or union operation in half.
 
 From the image shown, the slice by default is top-down, so your results will be half on the left and half on the right
 
-`parts` is one singular part, either a part or an union operation. Or a model or folder (UNSUPPORTED IN v0.1)
+`parts` is one singular part, either a part or an union operation. (Model and Folder support coming soon)
 
 `UseCFrameOffset` is a boolean, when set to true, Cut3r would use `CFrame:ToWorldSpace()` [(about CFrames)](https://create.roblox.com/docs/workspace/cframes), else Cut3r would use regular cframes
 
